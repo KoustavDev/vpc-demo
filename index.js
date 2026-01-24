@@ -38,6 +38,6 @@ app.post("/post", (req, res) => {
 app.listen(8000, () => {
   console.log(`Server is running on port 8000`);
 });
-// ssh ubuntu@210.79.129.25
+// ssh ubuntu@210.79.129.24
 // sudo chmod 600 /etc/ssl/certs/cloudflare.crt
 // sudo chown root:root /etc/ssl/private/cloudflare.key
